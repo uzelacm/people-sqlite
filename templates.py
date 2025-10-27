@@ -1,0 +1,5 @@
+CREATE_TABLE_STATEMENT: str = "CREATE TABLE IF NOT EXISTS {table_name}{column_names};"
+INSERT_STATEMENT: str = "INSERT INTO {table_name}{column_names} VALUES {values};"
+SELECT_STATEMENT: str = "SELECT * FROM {table_name} WHERE {condition};"
+UPDATE_STATEMENT: str = "UPDATE {table_name} SET {values} WHERE {condition};"
+DELETE_STATEMENT: str = "DELETE FROM {table_name} WHERE {condition};"
