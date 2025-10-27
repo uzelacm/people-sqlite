@@ -8,8 +8,6 @@ file_path = "people-100.csv"
 # 2. load csv
 list_of_objects = load_csv_file(file_path)
 
-# 3.templates
-
 # 4.
 con = sqlite3.connect("person.db")
 cur = con.cursor()
