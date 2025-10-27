@@ -4,7 +4,6 @@ from loader import load_csv_file
 from templates import CREATE_TABLE_STATEMENT, DELETE_STATEMENT, SELECT_STATEMENT, INSERT_STATEMENT, UPDATE_STATEMENT
 
 file_path = "people-100.csv"
-# 1. define dataclass
 
 # 2. load csv
 list_of_objects = load_csv_file(file_path)
